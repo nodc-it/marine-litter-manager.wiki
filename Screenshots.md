@@ -1,4 +1,3 @@
-# Screenshots
 ![main](https://user-images.githubusercontent.com/8235122/159734629-f884e917-d92a-42a5-a955-17ad0255bc97.png)
 
 ![10](https://user-images.githubusercontent.com/8235122/159734650-9ac89b69-9382-445a-bcf4-8116d1b63a61.png)
