@@ -7,4 +7,5 @@ The "Dictionary" contains a simple search engine that allows users to find vocab
 
 ## Links
 This area has been added as a useful list of the main URLs used to manage the litter formats.
+
 <img alt="Links interface" src="https://user-images.githubusercontent.com/8235122/159904622-6158489e-c877-4260-bc92-a2d97dbd964a.png" width=50%>
